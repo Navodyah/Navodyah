@@ -5,9 +5,9 @@
 <br/>
 
 # Hi there! I'm **Navodya Hansini** 👋
-### **Computer Science Undergraduate | Full-Stack & AI Developer**
+### **Computer Science Undergraduate | Full-Stack & AI Developer | QA Engineer**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&height=40&lines=Full-Stack+Web+Developer;AI+%26+ML+Enthusiast;Interactive+3D+UI+Designer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&height=40&lines=Full-Stack+Web+Developer;AI+%26+ML+Enthusiast;Interactive+3D+UI+Designer;QA+Engineer" alt="Typing SVG" />
 
 <p align="center">
   <em>"Building innovative solutions through technology, creativity, and continuous learning."</em>
